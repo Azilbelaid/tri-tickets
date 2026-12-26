@@ -1,0 +1,10 @@
+torch==2.16.0
+transformers==5.27.1
+sentencepiece==0.2.3
+sacremoses==0.2.0
+pandas==3.1.2
+pyarrow==26.0.1
+scikit-learn==1.10.0
+joblib==1.6.0
+matplotlib==3.11.2
+streamlit==1.69.0

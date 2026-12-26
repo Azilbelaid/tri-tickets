@@ -1,0 +1,10 @@
+[server]
+# La démo n'est visible que depuis cet ordinateur.
+address = "localhost"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+# Cache le bouton "Deploy", inutile pour une démo.
+toolbarMode = "minimal"

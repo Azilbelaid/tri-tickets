@@ -1,0 +1,75 @@
+﻿humeur;texte
+negatif;Bonjour, je suis vraiment déçu de votre service, j'attends une réponse depuis 3 semaines et rien ne se passe.
+negatif;C'est la troisième fois que je contacte le support pour le même problème, c'est inadmissible.
+negatif;Je voudrais être dédommagé pour les jours sans connexion que j'ai subis ce mois-ci.
+negatif;Votre conseiller m'a raccroché au nez hier, je trouve ça scandaleux.
+negatif;On m'avait promis un geste commercial et je n'ai toujours rien reçu, pouvez-vous faire le nécessaire ?
+negatif;Je suis client depuis 10 ans et je suis traité comme un numéro, ça ne peut plus durer.
+negatif;Le colis est arrivé cassé et personne ne me répond depuis une semaine, c'est honteux.
+negatif;Je demande un remboursement immédiat, votre produit ne correspond pas du tout à la description.
+negatif;Ça fait deux fois que vous me facturez le même mois, je veux une explication claire.
+negatif;L'agence m'a mal conseillé et je me retrouve avec des frais que je n'aurais jamais dû payer.
+negatif;Je suis furieux, mon virement n'est toujours pas arrivé alors que j'avais une urgence.
+negatif;Votre application plante sans arrêt et personne chez vous ne semble s'en soucier.
+negatif;J'exige de parler à un responsable, le service client n'a pas su résoudre mon problème.
+negatif;Encore un retard de livraison, c'est la quatrième fois ce trimestre, je veux un geste.
+negatif;Je trouve inacceptable d'avoir attendu 2h au téléphone pour qu'on me raccroche au nez.
+negatif;Mon assurance refuse de couvrir les dégâts alors que mon contrat le prévoit clairement, je conteste cette décision.
+negatif;Le technicien n'est jamais venu malgré le rendez-vous confirmé, je perds mon temps à cause de vous.
+negatif;Depuis le changement d'offre, tout fonctionne moins bien, je veux une compensation.
+negatif;Je suis sidéré par le manque de professionnalisme de votre équipe sur ce dossier.
+negatif;Ma carte a été bloquée sans aucune explication et personne ne peut me dire pourquoi, c'est inadmissible.
+negatif;J'ai déjà envoyé ce document trois fois, si vous ne traitez pas mon dossier je vais porter plainte.
+negatif;Le produit reçu ne correspond pas à ce que j'ai commandé, et le service après-vente m'ignore.
+negatif;Je veux une réponse écrite à ma réclamation du mois dernier, que vous n'avez jamais traitée.
+negatif;Votre retard a entraîné une pénalité que je refuse de payer, c'est de votre faute.
+negatif;Ça devient du harcèlement, vous me relancez pour une dette que j'ai déjà réglée deux fois.
+neutre;Bonjour, quels sont vos horaires d'ouverture le samedi ?
+neutre;Je voudrais changer l'adresse associée à mon compte.
+neutre;Comment puis-je ajouter un deuxième utilisateur à mon abonnement ?
+neutre;Pouvez-vous m'envoyer la documentation sur votre offre premium ?
+neutre;Je cherche à savoir si vous livrez dans mon département.
+neutre;Comment activer la carte que je viens de recevoir par courrier ?
+neutre;Quelle est la différence entre vos deux formules d'abonnement ?
+neutre;Je voudrais prendre rendez-vous avec un conseiller la semaine prochaine.
+neutre;Avez-vous une application disponible sur toutes les plateformes ?
+neutre;Je souhaite mettre à jour mon numéro de téléphone dans mon dossier.
+neutre;Comment puis-je parrainer un ami pour bénéficier de l'offre ?
+neutre;Est-ce que je peux suspendre temporairement la livraison pendant mes vacances ?
+neutre;Je voudrais des informations sur les options de garantie supplémentaire.
+neutre;Pouvez-vous m'indiquer comment fonctionne le programme de fidélité ?
+neutre;J'aimerais savoir comment augmenter mon plafond de paiement.
+neutre;Quels documents dois-je fournir pour ouvrir un compte chez vous ?
+neutre;Est-ce que vous proposez des offres étudiantes ?
+neutre;Comment puis-je télécharger une attestation d'assurance pour mon employeur ?
+neutre;Je voudrais changer de formule sans changer d'engagement.
+neutre;Pouvez-vous me dire comment fonctionne le cumul des points sur ma carte ?
+neutre;Je voudrais savoir si mon contrat est éligible à une offre de fidélité.
+neutre;Avez-vous un service de prêt entre particuliers ?
+neutre;Je souhaite simuler un nouveau crédit avant de me décider.
+neutre;Comment puis-je consulter l'historique de mes échanges avec le support ?
+positif;Je voudrais simplement vous remercier pour la qualité du service reçu cette semaine.
+positif;Je suis très content de l'intervention de ce matin, tout remarche.
+positif;Merci mille fois, votre collègue a été super gentil avec ma grand-mère.
+positif;Franchement bravo, je ne pensais pas que ce serait aussi simple.
+positif;Votre nouvelle offre me convient parfaitement, merci du conseil.
+positif;Je tenais à vous dire que votre service client est excellent.
+positif;Colis reçu en avance et en parfait état, merci !
+positif;Enfin un assureur qui tient parole, je suis comblé.
+positif;J'ai été très bien conseillée pour mon crédit, un vrai plaisir.
+positif;Génial, la connexion est bien plus rapide qu'avant.
+positif;Je vous mets cinq étoiles, vous les méritez.
+positif;Merci pour votre gentillesse et votre efficacité.
+positif;Le dépannage a été rapide et soigné, je suis satisfait.
+positif;Quelle belle surprise de recevoir une réponse aussi vite !
+positif;Je suis heureux d'être client chez vous.
+positif;Tout est réglé grâce à vous, merci infiniment.
+positif;L'application est claire et facile, j'apprécie beaucoup.
+positif;Remerciez Karim de ma part, il a été exceptionnel.
+positif;Très bonne expérience en agence aujourd'hui.
+positif;Vous avez été à la hauteur, je resterai chez vous avec plaisir.
+positif;Je ne regrette pas mon choix, le service est vraiment bon.
+positif;Impeccable, dossier bouclé en une journée.
+positif;Un immense merci pour votre soutien pendant cette période difficile.
+positif;Votre suivi est remarquable, je le dis à tout mon entourage.
+positif;C'est parfait comme ça, merci pour la correction.

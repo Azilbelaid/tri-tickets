@@ -1,0 +1,15 @@
+# Bibliothèques, modèles et données trop lourds pour GitHub
+.venv/
+modeles/
+data/brut/
+__pycache__/
+
+# Avis écrits par d'autres personnes : on ne les republie pas
+data/humeur_fr.csv
+data/test_avis_reels.csv
+data/test_avis_reels_2.csv
+
+# Brouillons et fichiers personnels
+data/apercu_100_lignes.csv
+data/echantillon_traduction*.csv
+brief-projet-tri-tickets.md

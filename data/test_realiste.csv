@@ -1,0 +1,126 @@
+categorie;texte
+reclamation;Bonjour, je suis vraiment déçu de votre service, j'attends une réponse depuis 3 semaines et rien ne se passe.
+reclamation;C'est la troisième fois que je contacte le support pour le même problème, c'est inadmissible.
+reclamation;Je voudrais être dédommagé pour les jours sans connexion que j'ai subis ce mois-ci.
+reclamation;Votre conseiller m'a raccroché au nez hier, je trouve ça scandaleux.
+reclamation;On m'avait promis un geste commercial et je n'ai toujours rien reçu, pouvez-vous faire le nécessaire ?
+reclamation;Je suis client depuis 10 ans et je suis traité comme un numéro, ça ne peut plus durer.
+reclamation;Le colis est arrivé cassé et personne ne me répond depuis une semaine, c'est honteux.
+reclamation;Je demande un remboursement immédiat, votre produit ne correspond pas du tout à la description.
+reclamation;Ça fait deux fois que vous me facturez le même mois, je veux une explication claire.
+reclamation;L'agence m'a mal conseillé et je me retrouve avec des frais que je n'aurais jamais dû payer.
+reclamation;Je suis furieux, mon virement n'est toujours pas arrivé alors que j'avais une urgence.
+reclamation;Votre application plante sans arrêt et personne chez vous ne semble s'en soucier.
+reclamation;J'exige de parler à un responsable, le service client n'a pas su résoudre mon problème.
+reclamation;Encore un retard de livraison, c'est la quatrième fois ce trimestre, je veux un geste.
+reclamation;Je trouve inacceptable d'avoir attendu 2h au téléphone pour qu'on me raccroche au nez.
+reclamation;Mon assurance refuse de couvrir les dégâts alors que mon contrat le prévoit clairement, je conteste cette décision.
+reclamation;Le technicien n'est jamais venu malgré le rendez-vous confirmé, je perds mon temps à cause de vous.
+reclamation;Depuis le changement d'offre, tout fonctionne moins bien, je veux une compensation.
+reclamation;Je suis sidéré par le manque de professionnalisme de votre équipe sur ce dossier.
+reclamation;Ma carte a été bloquée sans aucune explication et personne ne peut me dire pourquoi, c'est inadmissible.
+reclamation;J'ai déjà envoyé ce document trois fois, si vous ne traitez pas mon dossier je vais porter plainte.
+reclamation;Le produit reçu ne correspond pas à ce que j'ai commandé, et le service après-vente m'ignore.
+reclamation;Je veux une réponse écrite à ma réclamation du mois dernier, que vous n'avez jamais traitée.
+reclamation;Votre retard a entraîné une pénalité que je refuse de payer, c'est de votre faute.
+reclamation;Ça devient du harcèlement, vous me relancez pour une dette que j'ai déjà réglée deux fois.
+facture;Bonjour, je ne comprends pas le montant prélevé ce mois-ci, pouvez-vous m'expliquer ?
+facture;Ma facture a doublé par rapport au mois dernier sans que rien n'ait changé dans mon contrat.
+facture;Où puis-je récupérer mon dernier relevé, je ne le trouve pas dans mon espace client ?
+facture;Il y a une ligne sur ma facture que je ne reconnais pas du tout.
+facture;Je voudrais passer au prélèvement automatique, comment faire ?
+facture;Pouvez-vous me confirmer la date du prochain prélèvement ?
+facture;J'ai payé en espèces en agence mais ça n'apparaît pas encore sur mon compte.
+facture;Le montant indiqué ne correspond pas à celui annoncé lors de la souscription.
+facture;Je souhaite recevoir mes factures par courrier plutôt que par mail.
+facture;Pourquoi ai-je été facturé deux fois ce mois-ci pour le même service ?
+facture;Puis-je étaler le paiement de ma facture sur plusieurs mois ?
+facture;J'aimerais changer ma date de prélèvement, est-ce possible ?
+facture;Les frais de dossier sont-ils inclus dans le montant affiché ?
+facture;Je n'ai pas reçu ma facture du mois de novembre, pouvez-vous me la renvoyer ?
+facture;Pouvez-vous détailler les frais supplémentaires sur mon dernier relevé ?
+facture;Y a-t-il des frais si je paie en retard de quelques jours ?
+facture;Mon moyen de paiement a expiré, comment le mettre à jour ?
+facture;Je voudrais une facture au nom de mon entreprise pour cette commande.
+facture;Le taux appliqué sur mon crédit ne correspond pas à ce qui était prévu au départ.
+facture;Pouvez-vous m'envoyer un échéancier détaillé de mes remboursements ?
+facture;J'ai remarqué des frais bancaires inhabituels ce mois-ci, à quoi correspondent-ils ?
+facture;Comment obtenir un duplicata de ma facture de l'année dernière pour les impôts ?
+facture;Mon abonnement a été renouvelé plus cher que prévu, pouvez-vous vérifier ?
+facture;Je souhaite connaître le détail de ma prime d'assurance annuelle.
+facture;Est-il possible de régler ma facture en plusieurs fois sans frais ?
+technique;Mon internet coupe toutes les heures depuis hier soir, pouvez-vous vérifier la ligne ?
+technique;L'application se ferme toute seule dès que j'essaie de me connecter.
+technique;Je n'arrive plus à accéder à mon espace client depuis la mise à jour.
+technique;Le code reçu par SMS pour me connecter ne fonctionne jamais.
+technique;Ma box clignote en orange depuis ce matin, que dois-je faire ?
+technique;Impossible d'envoyer des messages, j'ai toujours le même message d'erreur.
+technique;Le site plante dès que j'arrive à l'étape du paiement.
+technique;Je n'ai plus de réseau depuis que je suis rentré de vacances.
+technique;La carte ne fonctionne plus sur aucun terminal, je pense qu'elle est défectueuse.
+technique;Mon compte affiche un solde erroné depuis la mise à jour de l'application.
+technique;Le virement que j'ai fait hier n'apparaît nulle part, ni débité ni crédité.
+technique;L'imprimante de reçus en agence ne fonctionnait pas, puis-je obtenir un justificatif ?
+technique;Depuis la dernière mise à jour, le GPS ne se synchronise plus avec l'appli.
+technique;Je reçois une erreur 404 à chaque fois que je clique sur mes documents.
+technique;Le capteur de ma montre connectée ne détecte plus mon rythme cardiaque.
+technique;Mon mot de passe ne passe jamais, même après plusieurs réinitialisations.
+technique;La connexion wifi se coupe uniquement dans certaines pièces de la maison.
+technique;L'écran reste bloqué sur le logo au démarrage depuis la mise à jour.
+technique;Je n'arrive pas à télécharger mon attestation, le bouton ne répond pas.
+technique;Le chatbot du site tourne en boucle sans jamais me rediriger vers un humain.
+technique;Ma caméra de surveillance ne s'affiche plus dans l'application depuis deux jours.
+technique;Le paiement sans contact ne fonctionne plus sur mon téléphone depuis la mise à jour.
+technique;J'ai un message d'erreur étrange quand je veux modifier mes coordonnées bancaires.
+technique;La synchronisation entre mon ordinateur et le cloud s'est arrêtée sans raison.
+technique;Le détecteur de fumée connecté sonne une alerte sans raison apparente chaque nuit.
+resiliation;Je souhaite résilier mon contrat à la fin du mois, quelle est la procédure ?
+resiliation;Je déménage à l'étranger et je dois arrêter mon abonnement, comment faire ?
+resiliation;Quels sont les frais si je résilie avant la fin de mon engagement ?
+resiliation;Je veux changer d'opérateur, pouvez-vous me donner mon RIO ?
+resiliation;Mon contrat se termine bientôt, je ne souhaite pas le renouveler.
+resiliation;Comment fermer mon compte définitivement, je n'utilise plus vos services ?
+resiliation;J'ai trouvé une offre moins chère ailleurs, je veux partir.
+resiliation;Je souhaite résilier mon assurance habitation, j'ai vendu le logement.
+resiliation;Puis-je résilier uniquement une partie de mon abonnement, pas tout ?
+resiliation;Je veux annuler mon renouvellement automatique avant le prélèvement.
+resiliation;Quel est le préavis pour résilier mon contrat de location ?
+resiliation;Je ne suis plus satisfait, je veux clôturer mon compte le plus vite possible.
+resiliation;Comment résilier ma carte de fidélité, je ne veux plus recevoir de prélèvements ?
+resiliation;Je change de banque, pouvez-vous me donner la procédure de clôture ?
+resiliation;Je veux résilier car je n'ai plus besoin de ce service depuis mon changement de situation.
+resiliation;Est-ce que je peux résilier en ligne ou dois-je passer en agence ?
+resiliation;Je souhaite suspendre temporairement mon abonnement, pas le résilier complètement.
+resiliation;Mon contrat de maintenance arrive à échéance, je ne veux pas le reconduire.
+resiliation;Je veux annuler mon essai gratuit avant d'être facturé.
+resiliation;Suite à un décès dans la famille, je dois résilier le contrat au nom du défunt.
+resiliation;J'ai changé d'avis, je ne veux plus de cette option, pouvez-vous l'enlever ?
+resiliation;Je pars à la retraite et je n'ai plus besoin de cette assurance professionnelle.
+resiliation;Comment me désinscrire complètement de vos services et de la newsletter ?
+resiliation;Je veux rompre le contrat avant l'échéance, quelles sont mes options ?
+resiliation;Pouvez-vous confirmer la date exacte de fin de mon engagement ?
+autre;Bonjour, quels sont vos horaires d'ouverture le samedi ?
+autre;Je voudrais changer l'adresse associée à mon compte.
+autre;Comment puis-je ajouter un deuxième utilisateur à mon abonnement ?
+autre;Pouvez-vous m'envoyer la documentation sur votre offre premium ?
+autre;Je cherche à savoir si vous livrez dans mon département.
+autre;Comment activer la carte que je viens de recevoir par courrier ?
+autre;Quelle est la différence entre vos deux formules d'abonnement ?
+autre;Je voudrais prendre rendez-vous avec un conseiller la semaine prochaine.
+autre;Avez-vous une application disponible sur toutes les plateformes ?
+autre;Je souhaite mettre à jour mon numéro de téléphone dans mon dossier.
+autre;Comment puis-je parrainer un ami pour bénéficier de l'offre ?
+autre;Est-ce que je peux suspendre temporairement la livraison pendant mes vacances ?
+autre;Je voudrais des informations sur les options de garantie supplémentaire.
+autre;Pouvez-vous m'indiquer comment fonctionne le programme de fidélité ?
+autre;J'aimerais savoir comment augmenter mon plafond de paiement.
+autre;Quels documents dois-je fournir pour ouvrir un compte chez vous ?
+autre;Je voudrais simplement vous remercier pour la qualité du service reçu cette semaine.
+autre;Est-ce que vous proposez des offres étudiantes ?
+autre;Comment puis-je télécharger une attestation d'assurance pour mon employeur ?
+autre;Je voudrais changer de formule sans changer d'engagement.
+autre;Pouvez-vous me dire comment fonctionne le cumul des points sur ma carte ?
+autre;Je voudrais savoir si mon contrat est éligible à une offre de fidélité.
+autre;Avez-vous un service de prêt entre particuliers ?
+autre;Je souhaite simuler un nouveau crédit avant de me décider.
+autre;Comment puis-je consulter l'historique de mes échanges avec le support ?
