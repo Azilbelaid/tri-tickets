@@ -6,7 +6,9 @@ Un outil qui lit un message client en français et trouve :
 2. **l'humeur du client** : négatif, neutre ou positif ;
 3. **le service** à qui l'envoyer.
 
-La réponse arrive en environ 0,1 seconde sur un PC portable, sans carte graphique et sans envoyer le message sur internet.
+**[Essayer la démo en ligne](https://azil231-tri-tickets.hf.space)** (gratuit, sans compte)
+
+Sur un PC portable, la réponse arrive en environ 0,1 seconde, sans carte graphique et sans envoyer le message sur internet.
 
 ![Capture de la démo](images/demo.jpg)
 
@@ -84,7 +86,8 @@ Pour l'adapter à une entreprise, il suffit de changer les noms des services et 
 
 | Fichier | Rôle |
 |---|---|
-| `app.py` | La démo Streamlit |
+| `app.py` | La démo Streamlit, à lancer sur son PC |
+| `demo_en_ligne/` | La même démo écrite avec Gradio, hébergée sur Hugging Face |
 | `code/01` et `02` | Nettoyer les données, puis les traduire en français |
 | `code/03` et `04` | Premier modèle simple, et son test sur des messages réalistes |
 | `code/05` | Préparer les avis pour l'humeur |
