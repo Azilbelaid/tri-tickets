@@ -59,33 +59,43 @@ EXEMPLES = [
     ["Mon dossier de sinistre traîne depuis deux mois et personne ne me répond !", "Assurance"],
 ]
 
-# Carte graphique si elle existe, sinon processeur.
-APPAREIL = "cuda" if torch.cuda.is_available() else "cpu"
-
-
-def charger(nom):
+def charger(nom, appareil):
     """Charge un modèle et son découpeur de texte."""
     dossier = f"{DOSSIER}/{PREFIXE}{nom}"
     tokeniseur = AutoTokenizer.from_pretrained(dossier)
     modele = AutoModelForSequenceClassification.from_pretrained(dossier)
-    return tokeniseur, modele.to(APPAREIL).eval()
+    return tokeniseur, modele.to(appareil).eval()
 
 
-MODELE_CATEGORIE = charger("categorie")
-MODELE_HUMEUR = charger("humeur")
+# Une copie des modèles sur le processeur, et une sur la carte graphique si elle existe.
+CARTE = "cuda" if torch.cuda.is_available() else "cpu"
+MODELES = {
+    appareil: [charger("categorie", appareil), charger("humeur", appareil)]
+    for appareil in {"cpu", CARTE}
+}
 
 
 def confiances(tokeniseur, modele, message):
     """Renvoie la confiance du modèle, entre 0 et 1, pour chaque réponse."""
     entree = tokeniseur(message, truncation=True, max_length=64, return_tensors="pt")
     with torch.no_grad():
-        scores = modele(**entree.to(APPAREIL)).logits.softmax(dim=1)[0].tolist()
+        scores = modele(**entree.to(modele.device)).logits.softmax(dim=1)[0].tolist()
     return {modele.config.id2label[i]: score for i, score in enumerate(scores)}
 
 
 @spaces.GPU(duration=5)  # prête une carte graphique pendant 5 secondes au plus
+def deviner_sur_carte(message):
+    return [confiances(*modele, message) for modele in MODELES[CARTE]]
+
+
 def deviner(message):
-    return confiances(*MODELE_CATEGORIE, message), confiances(*MODELE_HUMEUR, message)
+    """Utilise la carte graphique, ou le processeur si elle n'est pas disponible."""
+    try:
+        return deviner_sur_carte(message)
+    except Exception as erreur:
+        # Hugging Face limite le nombre d'essais gratuits par visiteur sur la carte.
+        print("Calcul sur le processeur :", type(erreur).__name__)
+        return [confiances(*modele, message) for modele in MODELES["cpu"]]
 
 
 def analyser(message, secteur):
